@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Connexion Webmail</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background-color: #f8f9fa;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .login-card {
+      max-width: 380px;
+      width: 100%;
+      border-radius: 10px;
+      padding: 2rem;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+      background: #fff;
+      text-align: center;
+    }
+    .login-card img {
+      width: 200px;
+      margin-bottom: 20px;
+    }
+    .alert-custom {
+      margin-top: 15px;
+    }
+  </style>
+</head>
+<body>
+  <div class="login-card">
+    <!-- Logo -->
+    <img src="BBS.png" alt="Logo">
+
+    <!-- Formulaire -->
+    <form>
+      <div class="mb-3">
+        <input type="text" class="form-control" placeholder="Nom d’utilisateur" required>
+      </div>
+      <div class="mb-3">
+        <input type="password" class="form-control" placeholder="Mot de passe" required>
+      </div>
+      <button type="submit" class="btn btn-primary w-100">Connexion</button>
+    </form>
+
+    <!-- Message d’erreur -->
+    <div class="alert alert-danger alert-custom" role="alert">
+      Votre session est invalide ou a expiré.
+    </div>
+
+    <small class="text-muted">Roundcube Webmail</small>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
